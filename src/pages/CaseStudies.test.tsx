@@ -9,9 +9,7 @@ describe("case studies page", () => {
     expect(featuredCases.map((item) => item.id)).toEqual([
       "chatswood-rsl",
       "gosford-rsl",
-      "shoalhaven",
       "club-mudgee",
-      "bankstown",
     ]);
     expect(featuredCases.some((item) => /doylo|ready/i.test(item.title))).toBe(false);
 

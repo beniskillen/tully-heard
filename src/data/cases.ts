@@ -1,10 +1,7 @@
 import { assetUrl } from '@/lib/assets';
 import gosfordImg from '@/assets/cases/gosford-rsl.jpeg';
 import yogisImg from '@/assets/cases/yogis-chatswood.webp';
-import shoalhavenImg from '@/assets/cases/shoalhaven.png';
 import mudgeeImg from '@/assets/cases/club-mudgee.webp';
-import bankstownImg from '@/assets/cases/bankstown.jpg';
-import growersLogo from '@/assets/logos/the-growers-by-ponte.png';
 import mudgeeLogo from '@/assets/logos/club-mudgee.svg';
 import cabraLogo from '@/assets/logos/cabra-vale-diggers.svg';
 import wollongongLogo from '@/assets/logos/wollongong-city-of-innovation.svg';
@@ -54,18 +51,6 @@ export const featuredCases: FeaturedCase[] = [
     result: 'Major investment strategy',
   },
   {
-    id: 'shoalhaven',
-    title: 'Shoalhaven Ex-Servos / The Growers',
-    headline: "Building a hospitality offer that broadens the club's trade.",
-    intro:
-      'The Growers was developed as a commercial food and beverage strategy for Shoalhaven Ex-Servos, using regional produce to attract a wider social audience.',
-    outcome:
-      'The concept gave the club a distinct hospitality business and a practical way to grow food and beverage trade beyond its existing members.',
-    image: shoalhavenImg,
-    logo: growersLogo,
-    result: 'Hospitality growth',
-  },
-  {
     id: 'club-mudgee',
     title: 'Club Mudgee / The Hub Sports Bar',
     headline: 'Putting an existing space to work for the business.',
@@ -77,22 +62,10 @@ export const featuredCases: FeaturedCase[] = [
     logo: mudgeeLogo,
     result: 'Stronger use of the venue',
   },
-  {
-    id: 'bankstown',
-    title: 'Bankstown Sports / Basement Brewhouse',
-    headline: 'Diversifying the offer to reach a new audience.',
-    intro:
-      'The Basement Brewhouse repositioned an existing sports bar at Bankstown Sports, creating a craft beer and casual dining business for a broader market.',
-    outcome:
-      'The new offer gave an existing space a contemporary role and supported a more diversified club business.',
-    image: bankstownImg,
-    logo: assetUrl('/clients/bankstown-sports.webp'),
-    result: 'A wider commercial offer',
-  },
 ];
 
-/** First four featured cases for the homepage carousel. */
-export const homeCaseTeasers = featuredCases.slice(0, 4);
+/** Featured cases for the homepage carousel. */
+export const homeCaseTeasers = featuredCases;
 
 export const moreWork: MoreWorkItem[] = [
   {
