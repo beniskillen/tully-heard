@@ -209,7 +209,7 @@ const CaseStudies = () => {
                   More selected work
                 </p>
                 <h2 className="font-display text-2xl text-foreground sm:text-3xl">
-                  A broader portfolio of <span className="italic text-primary">venue and precinct</span> engagements
+                  A broader portfolio of <span className="italic text-primary">strategic and commercial</span> engagements
                 </h2>
               </div>
             </div>

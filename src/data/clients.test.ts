@@ -3,8 +3,8 @@ import { approvedClientNames, tickerClients } from "./clients";
 
 describe("client lists", () => {
   it("keeps John's approved list unique and complete", () => {
-    expect(approvedClientNames).toHaveLength(52);
-    expect(new Set(approvedClientNames).size).toBe(52);
+    expect(approvedClientNames).toHaveLength(57);
+    expect(new Set(approvedClientNames).size).toBe(57);
   });
 
   it("only ticks sourced organisations from the approved list", () => {

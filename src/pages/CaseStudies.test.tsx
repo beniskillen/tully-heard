@@ -33,10 +33,13 @@ describe("case studies page", () => {
     expect(screen.queryByText(/200%/)).not.toBeInTheDocument();
     expect(screen.queryByText(/36,000\+/)).not.toBeInTheDocument();
 
-    expect(moreWork).toHaveLength(9);
-    expect(screen.getByText("Oak Point Golf Club")).toBeInTheDocument();
-    expect(screen.getByText("Cabra Vale Diggers Club Novotel")).toBeInTheDocument();
-    expect(screen.getByText("Club Mosman / The Fernery")).toBeInTheDocument();
+    expect(moreWork).toHaveLength(29);
+    expect(screen.getByText("Austral Bowling Club – NSW")).toBeInTheDocument();
+    expect(screen.getByText("Bankstown Sports Club – NSW")).toBeInTheDocument();
+    expect(screen.getByText("Twin Towns Group – NSW")).toBeInTheDocument();
+    expect(
+      screen.getByRole("heading", { name: /A broader portfolio of strategic and commercial engagements/i }),
+    ).toBeInTheDocument();
 
     expect(screen.getByText("Andrew Hoschke")).toBeInTheDocument();
     expect(screen.getByText("Mark Condi")).toBeInTheDocument();

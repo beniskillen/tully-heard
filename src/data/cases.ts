@@ -3,10 +3,6 @@ import gosfordImg from '@/assets/cases/gosford-rsl.jpeg';
 import yogisImg from '@/assets/cases/yogis-chatswood.webp';
 import mudgeeImg from '@/assets/cases/club-mudgee.webp';
 import mudgeeLogo from '@/assets/logos/club-mudgee.svg';
-import cabraLogo from '@/assets/logos/cabra-vale-diggers.svg';
-import wollongongLogo from '@/assets/logos/wollongong-city-of-innovation.svg';
-import moorePkLogo from '@/assets/logos/moore-park.svg';
-import centralRealLogo from '@/assets/logos/central-real-capital.svg';
 
 export type FeaturedCase = {
   id: string;
@@ -69,47 +65,148 @@ export const homeCaseTeasers = featuredCases;
 
 export const moreWork: MoreWorkItem[] = [
   {
-    title: 'Cabra Vale Diggers Club',
-    body: 'Strategic planning process(es) and feasibility review for major club integrated development.',
-    logo: cabraLogo,
+    title: 'Austral Bowling Club – NSW',
+    body: 'Independent commercial and financial feasibility assessment of a major clubhouse redevelopment, including gaming market analysis, review of architectural concepts, capital costs, development staging, and the Club\'s funding capacity.',
+    logo: assetUrl('/clients/austral-bowling-club.webp'),
   },
   {
-    title: 'Karuah RSL Club',
-    body: 'Premises optimisation plan and execution to transform the Club and maximise growth opportunity from surrounding catchment (Ongoing).',
-    logo: assetUrl('/clients/karuah-ex-services.webp'),
+    title: 'Ballina RSL – NSW',
+    body: 'Long-term club and property development strategy underpinned by member and non-member research, market analysis, and financial modelling. Subsequent engagements include strategic planning and financial feasibility assessments of major capital works.',
+    logo: assetUrl('/clients/ballina-rsl.webp'),
   },
   {
-    title: 'Oaks Hotel Neutral Bay',
-    body: "Site premises plan, concept development and execution, including Taffy's sports bar.",
-    logo: assetUrl('/clients/oaks-taffeys.webp'),
+    title: 'Bankstown Sports Club – NSW',
+    body: 'Multiple engagements over many years covering group-wide strategic planning, consumer research, food and beverage concept development, venue positioning and commercial feasibility. Key projects include Bankstown Brewhouse, Birrong Sports, Lady Banks and the preliminary feasibility of the Flinders Centre commercial tower. Development and facilitation of several customised overseas industry study tours.',
+    logo: assetUrl('/clients/bankstown-sports.webp'),
   },
   {
-    title: 'Oak Point Golf Club',
-    body: 'Strategic planning and modelling including for new course transition.',
+    title: 'Box Hill RSL – VIC',
+    body: 'Long-term strategic and commercial planning focused on the Club\'s significant property assets and the changing nature of the surrounding precinct. Assessment of development opportunities, income diversification, and alternative commercial development models.',
+    logo: assetUrl('/clients/box-hill-rsl.webp'),
   },
   {
-    title: 'Wollongong Council Theatre Site',
-    body: 'Hospitality advisory support for a government-led venue and precinct opportunity.',
-    logo: wollongongLogo,
+    title: 'Brisbane Lions AFC – QLD',
+    body: 'Independent feasibility assessment of the staged redevelopment of Lions@Springwood and a proposed new greenfield hospitality, gaming, and entertainment venue. Market analysis, venue positioning, gaming opportunities, financial modelling, and assessment of capital investment returns.',
+    logo: assetUrl('/clients/lions-afl.svg'),
   },
   {
-    title: 'Moore Park Golf Club',
-    body: 'Hospitality assistance for the NSW State Government Moore Park Golf Club redevelopment.',
-    logo: moorePkLogo,
+    title: 'Broken Hill Musicians Club – NSW',
+    body: 'Venue repositioning and site development strategy, with a particular focus on sports bar and cinema concepts, creative direction, spatial planning and supporting financial projections.',
+    logo: assetUrl('/clients/broken-hill-musicians-club.webp'),
   },
   {
-    title: 'Cabra Vale Diggers Club Novotel',
-    body: 'Financial modelling assistance.',
-    logo: cabraLogo,
+    title: 'Brothers Leagues Group – Cairns, QLD',
+    body: 'Development of food and beverage strategies for Brothers Leagues Club and Fuller Sports Club, including market research, venue positioning, financial modelling, and design advisory. Ongoing gaming advisory services covering performance analysis, product mix, gaming floor optimisation, and management support.',
+    logo: assetUrl('/clients/brothers-cairns.webp'),
   },
   {
-    title: 'Central Real Capital',
-    body: 'Integrated resort feasibility and assessment.',
-    logo: centralRealLogo,
+    title: 'Canberra Southern Cross Club – ACT',
+    body: 'Repositioning and relaunch of Woden Central, independent assessment of the Tuggeranong redevelopment strategy and development of a commercial business case for the Yacht Club\'s functions and events offering.',
+    logo: assetUrl('/clients/southern-cross-club-canberra.svg'),
   },
   {
-    title: 'Club Mosman / The Fernery',
-    body: 'Premises optimisation, concept development and execution, including The Fernery rooftop venue.',
-    logo: assetUrl('/clients/club-mosman.svg'),
+    title: 'Club Mudgee – NSW',
+    body: 'Long-term club and site development strategy supported by member and consumer research, financial modelling, and assessment of business diversification opportunities. Ongoing implementation advisory across successive stages of the Club\'s gaming and hospitality redevelopment.',
+    logo: mudgeeLogo,
+  },
+  {
+    title: 'Club Sapphire – NSW',
+    body: 'Assessment of core business performance, with a particular focus on gaming, the competitive market, customer experience, and the commercial use of existing trading areas. Financial modelling to inform future capital investment priorities.',
+    logo: assetUrl('/clients/club-sapphire.webp'),
+  },
+  {
+    title: 'Club West Wyalong – NSW',
+    body: 'Long-term development strategy across the Club\'s three venues, covering hospitality, golf, bowls, and accommodation. Member and market research, business unit performance reviews and financial modelling to determine future venue positioning and investment priorities.',
+    logo: assetUrl('/clients/club-west-wyalong.webp'),
+  },
+  {
+    title: 'Corrimal RSL – NSW',
+    body: 'Development of the Club\'s strategic direction and staged premises redevelopment strategy, supported by financial feasibility assessment. Ongoing commercial and implementation advisory to assist management and the Board in delivering the agreed development priorities.',
+    logo: assetUrl('/clients/corrimal-rsl.webp'),
+  },
+  {
+    title: 'Ettalong Diggers – NSW',
+    body: 'Independent business case assessment of the Club\'s catering operations, including industry benchmarking, menu and labour reviews, venue positioning, and financial projections. Subsequent strategic planning with the Board and management.',
+    logo: assetUrl('/clients/ettalong-diggers.webp'),
+  },
+  {
+    title: 'Lightning Ridge Bowling Club – NSW',
+    body: 'Tourism-focused venue repositioning and business diversification strategy across two potential development sites, including consumer research, concept development, brand positioning, financial feasibility, and implementation planning.',
+    logo: assetUrl('/clients/lightning-ridge-bowling-club.webp'),
+  },
+  {
+    title: 'Long Reef Golf Club – NSW',
+    body: 'Business performance assessment and long-term site development strategy supported by member research and financial modelling. Subsequent assessment of clubhouse redevelopment options, capital investment priorities, development staging, and funding capacity.',
+    logo: assetUrl('/clients/long-reef-golf-club.webp'),
+  },
+  {
+    title: 'Massey Park Golf Club – NSW',
+    body: 'Independent commercial and financial feasibility assessment of the proposed clubhouse redevelopment, including projected trading performance, gaming opportunities, funding requirements, and the Club\'s capacity to service debt.',
+    logo: assetUrl('/clients/massey-park-golf-club.webp'),
+  },
+  {
+    title: 'Milton Ulladulla ExServos Club – NSW',
+    body: 'Food and beverage-led venue positioning strategy based on consumer research, market segmentation, and competitor analysis. Concept development, brand positioning, and financial feasibility to inform master planning and future venue development.',
+    logo: assetUrl('/clients/milton-ulladulla-ex-servos.webp'),
+  },
+  {
+    title: 'Mollymook Golf Club – NSW',
+    body: 'Independent financial assessments to inform the Club\'s long-term master planning and investment strategy. Review of capital works programs, potential property acquisitions, financial projections, and the Club\'s investment capacity.',
+    logo: assetUrl('/clients/mollymook-golf-club.webp'),
+  },
+  {
+    title: 'Moorebank Sports Club – NSW',
+    body: 'Long-term club and site development strategy, including assessment of alternative development options, future land use, capital investment priorities, and financial modelling to inform the Club\'s master planning process.',
+    logo: assetUrl('/clients/moorebank-sports.webp'),
+  },
+  {
+    title: 'Mulwala Water Ski Club – NSW',
+    body: 'Multiple engagements covering growth strategy, financial performance, business improvement, and long-term strategic planning. Ongoing commercial and implementation advisory to support the Club\'s staged redevelopment and capital investment program.',
+    logo: assetUrl('/clients/mulwala-water-ski-club.webp'),
+  },
+  {
+    title: 'Narromine USMC – NSW',
+    body: 'Independent business case assessment for the refurbishment of the Club\'s gaming and bar facilities, including financial health, architectural layout, operational efficiencies, capital investment requirements, and projected returns.',
+    logo: assetUrl('/clients/narromine-usmc.webp'),
+  },
+  {
+    title: 'Oak Point Golf Club – NSW',
+    body: 'Financial strategy and strategic planning following the amalgamation of Kogarah and Liverpool Golf Clubs, including financial modelling, membership analysis, capital investment priorities, and development of the Board\'s long-term strategic direction.',
+    logo: assetUrl('/clients/oak-point-golf-club.webp'),
+  },
+  {
+    title: 'Parramatta Leagues Club – NSW',
+    body: 'Strategic and commercial advisory supporting the development of the Parramatta Live precinct. Independent master plan assessment focused on core business performance, venue layout, competitive positioning, customer experience, and financial modelling.',
+    logo: assetUrl('/clients/parramatta-leagues-club.webp'),
+  },
+  {
+    title: 'South Tweed Sports Club – NSW',
+    body: 'Strategic planning with the Board and management, drawing on existing market research, master planning, and capital investment priorities. Development of an implementation plan with defined actions, delivery timeframes, and accountabilities.',
+    logo: assetUrl('/clients/south-tweed-sports.webp'),
+  },
+  {
+    title: 'St Marys Diggers & Band Club – NSW',
+    body: 'Long-term development strategies for both club sites following amalgamation. Extensive member and non-member research, demographic analysis, business intelligence, and financial modelling to inform future site offerings, capital investment, and commercial master planning.',
+    logo: assetUrl('/clients/st-marys-diggers-band-club.webp'),
+  },
+  {
+    title: 'Strathfield Sports Club – NSW',
+    body: 'Food and beverage positioning strategies for the Club\'s ground and first-floor trading areas, including consumer research, market segmentation, concept development, brand positioning, financial feasibility, and operational planning.',
+    logo: assetUrl('/clients/strathfield-sports.webp'),
+  },
+  {
+    title: 'The Coast Golf Club – NSW',
+    body: 'Independent assessment of the Club\'s proposed master plan and future business model, including alternative operating scenarios, financial modelling, capital investment requirements, development staging, and projected investment returns.',
+    logo: assetUrl('/clients/the-coast-golf-club.webp'),
+  },
+  {
+    title: 'The Fraternity Club – NSW',
+    body: 'Independent business case assessment covering financial health, industry benchmarking, gaming performance, and alternative capital investment options. Commercial recommendations to improve core business performance and returns on future investment.',
+    logo: assetUrl('/clients/fraternity-club.webp'),
+  },
+  {
+    title: 'Twin Towns Group – NSW',
+    body: 'Long-term club and site development strategy for Club Banora, supported by extensive member and non-member research, demographic analysis, assessment of alternative land uses and financial modelling to inform commercial master planning and capital investment decisions.',
+    logo: assetUrl('/clients/twin-towns-group.svg'),
   },
 ];
