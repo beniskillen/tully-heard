@@ -27,36 +27,36 @@ export const featuredCases: FeaturedCase[] = [
     title: 'Chatswood RSL / Yogi’s Sports Bar',
     headline: 'Repositioning the venue to attract new markets and drive business growth.',
     intro:
-      "Part of a broader TH-led strategy to strengthen Chatswood RSL's existing business while attracting a younger audience through a contemporary sports bar and hospitality experience.",
+      "Over a three-year engagement, TH worked closely with Chatswood RSL's leadership to develop and implement a comprehensive business and investment strategy, underpinned by member and consumer research, feasibility assessments, and financial modelling. The strategy focused on strengthening the Club's core business and enhancing the experience for existing members, including the refurbishment of its bistro and Asian restaurant, while attracting a younger demographic through the development of Yogi's Sports Bar.",
     outcome:
-      'The work strengthened the existing club business and delivered strong commercial results, while opening a contemporary hospitality offer for a younger audience.',
+      'The Club has since more than doubled annual visitation, achieved significant revenue growth, improved its NSW gaming ranking and substantially increased profitability.',
     image: yogisImg,
     logo: assetUrl('/clients/chatswood-rsl.webp'),
-    result: 'New-market growth',
+    result: 'Doubled visitation',
   },
   {
     id: 'gosford-rsl',
     title: 'Gosford RSL',
-    headline: 'Setting the commercial direction for a major venue investment.',
+    headline: 'Transforming an established club into a leading regional hospitality destination.',
     intro:
-      "A TH-led strategy for Gosford RSL's redevelopment, testing how dining, events, sport and community spaces could strengthen the club's long-term business.",
+      "TH's involvement commenced in 2016 with a comprehensive research and strategy engagement to determine the long-term direction of the Club and maximise the commercial potential of its business and property assets. Underpinned by extensive member and consumer research, market analysis and financial modelling, the strategy provided the commercial foundation for the development of a new $54 million Club, incorporating contemporary dining, entertainment, gaming, and function facilities.",
     outcome:
-      'The strategy gave the Board a clear commercial direction before committing to a major investment in the venue.',
+      "Since opening in 2024, the Club has achieved strong commercial performance and significantly strengthened its financial position. TH continues to work with the Club's leadership on its longer-term strategic direction.",
     image: gosfordImg,
     logo: assetUrl('/clients/gosford-rsl.svg'),
-    result: 'Major investment strategy',
+    result: '$54m club strategy',
   },
   {
     id: 'club-mudgee',
-    title: 'Club Mudgee / The Hub Sports Bar',
-    headline: 'Putting an existing space to work for the business.',
+    title: 'Club Mudgee',
+    headline: 'Driving sustainable business growth through strategic planning and staged capital investment.',
     intro:
-      'The Hub Sports Bar gave an underused area of Club Mudgee a clearer commercial role, connecting sport and community use with day-to-day trade.',
+      "Over more than six years, TH has worked closely with Club Mudgee's leadership on its business and site development strategy, underpinned by member and consumer research, market analysis and financial feasibility. The strategy identified opportunities to strengthen the Club's core business, attract emerging markets, and unlock the commercial potential of its property assets through a staged investment program.",
     outcome:
-      'An existing part of the club now contributes more directly to trade, rather than sitting underused.',
+      "TH's involvement has extended from strategy development through to design development and implementation advisory, including significant gaming and hospitality improvements. TH continues to work closely with the Board and management to build on the strong commercial outcomes achieved to date.",
     image: mudgeeImg,
     logo: mudgeeLogo,
-    result: 'Stronger use of the venue',
+    result: 'Staged capital growth',
   },
 ];
 

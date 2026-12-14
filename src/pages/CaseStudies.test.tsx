@@ -22,10 +22,13 @@ describe("case studies page", () => {
     await waitFor(() => {
       expect(screen.getByRole("heading", { name: "Chatswood RSL / Yogi’s Sports Bar" })).toBeInTheDocument();
     expect(
-      screen.getByText(/delivered strong commercial results/i),
+      screen.getByText(/more than doubled annual visitation/i),
     ).toBeInTheDocument();
     });
     expect(screen.getByText("Gosford RSL")).toBeInTheDocument();
+    expect(featuredCases[1].headline).toMatch(/leading regional hospitality destination/i);
+    expect(featuredCases[2].title).toBe("Club Mudgee");
+    expect(featuredCases[2].headline).toMatch(/staged capital investment/i);
     expect(screen.queryByText(/The Doylo/)).not.toBeInTheDocument();
     expect(screen.queryByText(/Ready’s Bar/)).not.toBeInTheDocument();
     expect(screen.queryByText("Challenge")).not.toBeInTheDocument();
